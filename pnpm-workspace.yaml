@@ -1,6 +1,6 @@
 overrides:
-  '@ionic/angular': 9.1.0
-  '@ionic/core': 9.1.0
+  '@ionic/angular': 9.1.1
+  '@ionic/core': 9.1.1
   '@jridgewell/sourcemap-codec': 1.6.0
   '@sneat/extension-media-contract': 0.1.1
   # The app is zoneless (no zone.js devDependency, no provideZoneChangeDetection
@@ -10,16 +10,16 @@ overrides:
   # resolvable — so it keeps getting pulled back in on every `pnpm install`
   # even with no direct dependency on it. `-` tells pnpm to never resolve it.
   'zone.js': '-'
-  '@angular-devkit/core': 22.3.1
-  '@angular-devkit/schematics': 22.3.1
-  '@angular/router': 22.3.3
-  '@angular/platform-server': 22.3.3
-  '@angular/platform-browser-dynamic': 22.3.3
-  '@angular/platform-browser': 22.3.3
-  '@angular/forms': 22.3.3
-  '@angular/core': 22.3.3
-  '@angular/common': 22.3.3
-  '@angular/animations': 22.3.3
+  '@angular-devkit/core': 22.3.2
+  '@angular-devkit/schematics': 22.3.2
+  '@angular/router': 22.3.4
+  '@angular/platform-server': 22.3.4
+  '@angular/platform-browser-dynamic': 22.3.4
+  '@angular/platform-browser': 22.3.4
+  '@angular/forms': 22.3.4
+  '@angular/core': 22.3.4
+  '@angular/common': 22.3.4
+  '@angular/animations': 22.3.4
   '@sneat/api-firebase-auth': 0.27.64
   '@sneat/api-public': 0.27.64
   '@sneat/api': 0.27.64
@@ -48,7 +48,7 @@ overrides:
   '@sneat/space-services': 0.27.64
   '@sneat/ui': 0.27.64
   '@sneat/wizard': 0.27.64
-  '@angular/compiler': 22.3.3
+  '@angular/compiler': 22.3.4
   # Dependabot CVE fixes forced onto transitive deps (firebase@12 / dev tooling).
   # `>=` floors so pnpm resolves the highest compatible patched version rather
   # than pinning. Prune an entry once the direct dep that pulls the vulnerable
